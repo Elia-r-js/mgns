@@ -30,7 +30,7 @@ const config: Config = {
         teal: "#164E52",
       },
       fontFamily: {
-        sans: ["var(--font-vazirmatn)", "Tahoma", "Segoe UI", "system-ui", "sans-serif"],
+        sans: ["var(--font-b-nazanin)", "Tahoma", "Segoe UI", "system-ui", "sans-serif"],
       },
     },
   },

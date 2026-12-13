@@ -15,7 +15,8 @@ html {
 }
 
 body {
-  font-family: var(--font-vazirmatn), Tahoma, "Segoe UI", system-ui, sans-serif;
+  font-family: var(--font-b-nazanin), Tahoma, "Segoe UI", system-ui, sans-serif;
+  font-weight: 500;
   background: #000000;
   color: #e5e7eb;
   -webkit-font-smoothing: antialiased;
@@ -52,6 +53,9 @@ body {
 
 .ticker-track {
   animation: ticker-scroll 36s linear infinite;
+  backface-visibility: hidden;
+  contain: layout paint;
+  will-change: transform;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,10 +4,12 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import "./globals.css";
 
-const vazirmatn = localFont({
-  src: "./fonts/Vazirmatn-VariableFont_wght.ttf",
-  weight: "100 900",
-  variable: "--font-vazirmatn",
+const bNazanin = localFont({
+  src: [
+    { path: "./font/BNAZANIN.woff2", weight: "400", style: "normal" },
+    { path: "./font/BNAZANB.woff2", weight: "700", style: "normal" },
+  ],
+  variable: "--font-b-nazanin",
   display: "swap",
   fallback: ["Tahoma", "Segoe UI", "system-ui", "sans-serif"],
 });
@@ -47,7 +49,7 @@ export const metadata: Metadata = {
     title: "معین گستران نیرو سازه MGNS — از اندیشه تا انرژی، از طراحی تا سازندگی",
     description:
       "مهندسی، تأمین تجهیزات و اجرای پروژه‌های برق ۲۰ کیلوولت، نیروگاه خورشیدی، عمران، مکانیک و تأسیسات. Engineering, Procurement, Construction & Energy Solutions.",
-    images: [{ url: "/images/hero-pylon-wide.jpg", width: 2352, height: 1008 }],
+    images: [{ url: "/images/hero-pylon-wide2edition.jpg", width: 1143, height: 1273 }],
   },
   alternates: { canonical: "/" },
 };
@@ -56,8 +58,8 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="fa" dir="rtl" className={vazirmatn.variable}>
-      <body className="font-sans">
+    <html lang="fa" dir="rtl" className={bNazanin.variable}>
+      <body>
         <div className="min-h-screen bg-black">
           <Header />
           <main>{children}</main>
