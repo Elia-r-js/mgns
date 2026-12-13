@@ -1,5 +1,6 @@
 import { getImageProps } from "next/image";
 import { CERTIFICATES, PHONE_TEL, TICKER_ITEMS } from "@/lib/data";
+import ScrollingTicker from "./ScrollingTicker";
 
 const HERO_ALT =
   "دکل بزرگ انتقال برق با فرم مثلثی به‌صورت کامل، ردیف پنل‌های خورشیدی در پایین دکل و سوله‌های صنعتی در پشت پنل‌ها، روی پس‌زمینه کاملاً مشکی";
@@ -14,9 +15,9 @@ const {
 } = getImageProps({
   alt: HERO_ALT,
   sizes: "(max-width: 760px) 100vw, 50vw",
-  src: "/images/hero-pylon-wide.jpg",
-  width: 2352,
-  height: 1008,
+  src: "/images/hero-pylon-wide2edition.jpg",
+  width: 1143,
+  height: 1273,
 });
 
 const { props: { srcSet: heroMobileSrcSet, ...heroMobileProps } } = getImageProps({
@@ -47,7 +48,7 @@ export default function Hero() {
               alt={HERO_ALT}
               loading="eager"
               fetchPriority="high"
-              className="absolute inset-0 h-full w-full object-cover object-center brightness-[1.32] contrast-[1.06] saturate-[1.15]"
+              className="absolute inset-0 h-full w-full object-cover object-center brightness-[.72] contrast-[1.06] saturate-[1.15]"
             />
           </picture>
           <div className="absolute inset-0 -z-10 bg-black/20" aria-hidden="true" />
@@ -62,7 +63,7 @@ export default function Hero() {
               نیرو سازه
               <span className="block text-2xl text-silver md:text-3xl">(MGNS)</span>
             </h1>
-            <p className="mt-4 flex items-center gap-2 text-xl font-bold text-yellow-600">
+            <p className="mt-4 flex items-center gap-2 text-xl font-bold text-red-300">
               <svg
                 viewBox="0 0 24 24"
                 className="h-5 w-5 shrink-0 text-energy"
@@ -73,7 +74,7 @@ export default function Hero() {
               </svg>
               «از اندیشه تا انرژی، از طراحی تا سازندگی»
             </p>
-            <p className="mt-4 leading-8 text-slate-300">
+            <p className="mt-4 leading-8 text-slate-300 font-bold">
               مهندسی امروز، زیرساخت فردا؛ از طراحی و مهندسی تا اجرا،
               راه‌اندازی و بهره‌برداری پروژه‌های زیرساختی و انرژی.
             </p>
@@ -109,18 +110,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Ticker */}
-      <div className="overflow-hidden border-t border-white/10 bg-black py-3" dir="ltr">
-        <div className="ticker-track flex w-max gap-8 whitespace-nowrap">
-          {[...TICKER_ITEMS, ...TICKER_ITEMS].map((item, i) => (
-            <span key={i} className="flex items-center gap-2 text-sm text-slate-200">
-              <span className="font-bold text-brand-light">{item.code}</span>
-              <span>{item.label}</span>
-              <span className="text-energy/70">•</span>
-            </span>
-          ))}
-        </div>
-      </div>
+      <ScrollingTicker items={TICKER_ITEMS} />
     </section>
   );
 }
