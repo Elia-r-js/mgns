@@ -21,11 +21,12 @@ export default function MechanicalPage() {
           desc="مهم‌ترین بخش سایت: فهرست کامل توانمندی‌های مهندسی شرکت در پنج حوزه — با مانور ویژه روی نیروگاه‌های خورشیدی و پست‌های برق."
         />
         <div className="grid gap-6 md:grid-cols-2">
-          <ExpertiseCard en="Mechanical Engineering" fa="مهندسی مکانیک" items={MECHANICAL_ITEMS} />
+          <ExpertiseCard en="Mechanical Engineering" fa="مهندسی مکانیک" items={MECHANICAL_ITEMS} image="/images/mecahnic.jpg" />
           <ExpertiseCard
             en="MEP Services"
             fa="تأسیسات ساختمانی و صنعتی (MEP)"
             items={MEP_ITEMS}
+            image="/images/tasisat.jpg"
           />
         </div>
       </section>
