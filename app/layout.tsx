@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     "پیمانکار EPC",
     "ساتبا",
     "شرکت توزیع برق",
-    "تأسیسات MEP",
+    "تأسیات MEP",
     "عمران صنعتی",
     "ساوه",
     "شهر صنعتی کاوه",
@@ -43,6 +43,7 @@ export const metadata: Metadata = {
     "20kV substation",
     "EPC contractor Iran",
   ],
+  icons: [{ url: "/images/logo.jpg" }],
   openGraph: {
     type: "website",
     locale: "fa_IR",
