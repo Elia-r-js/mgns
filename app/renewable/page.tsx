@@ -25,7 +25,7 @@ export default function RenewablePage() {
             en="Solar Power Plants — Development, EPC & O&M"
             fa="نیروگاه‌های خورشیدی"
             items={SOLAR_ITEMS}
-            image="/images/solar-farm.jpg"
+            image="/images/solarpanel2.jpg"
             alt="نیروگاه خورشیدی — Solar Power Plant"
             wide
           />
